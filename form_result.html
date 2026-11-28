@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Result</title>
+</head>
+<body>
+
+    <h1>Submitted Information</h1>
+
+    <div id="result"></div>
+
+    <script>
+        let data = new URLSearchParams(window.location.search);
+        let result = document.getElementById("result");
+
+        data.forEach(function(value, name) {
+            result.innerHTML += "<p><b>" + name + ":</b> " + value + "</p>";
+        });
+    </script>
+
+    <a href="register.html">Back to Registration</a>
+
+</body>
+</html>

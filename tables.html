@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Timetable and Lists</title>
+
+    <style>
+        /* Styling the timetable */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        thead {
+            background-color: lightblue;
+        }
+
+        tfoot {
+            background-color: lightgray;
+        }
+
+        /* A class used by multiple div elements */
+        .info-box {
+            background-color: lightyellow;
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid gray;
+        }
+
+        /* Styling the main heading */
+        #main-heading {
+            color: darkblue;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+    <a href="index.html">Home</a> |
+    <a href="tables.html">Timetable</a> |
+    <a href="register.html">Register</a> |
+    <a href="media.html">Media</a>
+</nav>
+<hr>
+
+    <h1 id="main-heading">My Weekly Timetable</h1>
+
+    <!-- Weekly Timetable -->
+    <table>
+
+        <caption>My University Weekly Schedule</caption>
+
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>9:00 - 10:00</th>
+                <th>10:00 - 11:00</th>
+                <th>11:00 - 12:00</th>
+                <th>12:00 - 1:00</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td>Programming</td>
+                <td>English</td>
+                <td colspan="2">ICT Lab (2 Hours)</td>
+            </tr>
+
+            <tr>
+                <td>Tuesday</td>
+                <td rowspan="2">Programming</td>
+                <td>Mathematics</td>
+                <td>Physics</td>
+                <td>English</td>
+            </tr>
+
+            <tr>
+                <td>Wednesday</td>
+                <td>ICT</td>
+                <td>Mathematics</td>
+                <td>Physics</td>
+            </tr>
+
+            <tr>
+                <td>Thursday</td>
+                <td>English</td>
+                <td>Programming</td>
+                <td>ICT</td>
+                <td>Mathematics</td>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+                <td>Physics</td>
+                <td>English</td>
+                <td colspan="2">Free Time</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="5">End of Weekly Schedule</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+
+    <!-- Ordered List -->
+    <h2>Steps to Make a Web Page</h2>
+
+    <ol>
+        <li>Open VS Code.</li>
+        <li>Create an HTML file.</li>
+        <li>Write the HTML structure.</li>
+        <li>Add headings, paragraphs and images.</li>
+        <li>Save the file.</li>
+        <li>Open it in a browser.</li>
+    </ol>
+
+
+    <!-- Unordered List with Nested List -->
+    <h2>My Courses</h2>
+
+    <ul>
+        <li>Programming Fundamentals
+            <ul>
+                <li>C++ Basics</li>
+                <li>Functions</li>
+                <li>Arrays</li>
+            </ul>
+        </li>
+
+        <li>English</li>
+        <li>Mathematics</li>
+        <li>Physics</li>
+        <li>Application of ICT</li>
+    </ul>
+
+
+    <!-- Description List -->
+    <h2>HTML Terms</h2>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>HTML is used to create the structure of web pages.</dd>
+
+        <dt>Tag</dt>
+        <dd>A tag is a keyword written inside angle brackets.</dd>
+
+        <dt>Element</dt>
+        <dd>An element consists of an opening tag, content and closing tag.</dd>
+    </dl>
+
+
+    <!-- Two div elements using the same class -->
+    <h2>About Web Development</h2>
+
+    <div class="info-box">
+        <h3>HTML</h3>
+        <p>HTML provides the structure of a website.</p>
+    </div>
+
+    <div class="info-box">
+        <h3>CSS</h3>
+        <p>CSS is used to design and style a website.</p>
+    </div>
+
+    <p>
+        My favourite part of web development is
+        <span style="color: red;">HTML</span>.
+    </p>
+
+
+    <!-- Link back to home page -->
+    <p>
+        <a href="index.html">Back to Home Page</a>
+    </p>
+
+</body>
+</html>

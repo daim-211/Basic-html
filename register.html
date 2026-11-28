@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+    <nav>
+    <a href="index.html">Home</a> |
+    <a href="tables.html">Timetable</a> |
+    <a href="register.html">Register</a> |
+    <a href="media.html">Media</a>
+</nav>
+<hr>
+
+    <h1>Student Registration Form</h1>
+
+    <form action="form_result.html" method="get">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+
+            <label for="pass">Password:</label>
+            <input type="password" id="pass" name="password" required>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter email">
+            <br><br>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone">
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+
+            <label for="color">Favourite Color:</label>
+            <input type="color" id="color" name="color">
+            <br><br>
+
+            <label for="photo">Upload Photo:</label>
+            <input type="file" id="photo" name="photo">
+            <br><br>
+
+            <label for="website">Website:</label>
+            <input type="url" id="website" name="website">
+            <br><br>
+
+            <label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+            <br><br>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label for="semester">Semester:</label>
+            <input type="number" id="semester" name="semester" min="1" max="8">
+            <br><br>
+
+            <label for="marks">Study Level:</label>
+            <input type="range" id="marks" name="level" min="1" max="10">
+            <br><br>
+
+            <label for="course">Select Course:</label>
+            <select id="course" name="course">
+                <option selected>Computer Science</option>
+                <option>Software Engineering</option>
+                <option>Cyber Security</option>
+            </select>
+            <br><br>
+
+            <label for="city">University:</label>
+            <input list="universities" id="city" name="university">
+            <datalist id="universities">
+                <option value="Air University">
+                <option value="NUST">
+                <option value="FAST">
+            </datalist>
+            <br><br>
+
+            <label for="about">About Yourself:</label><br>
+            <textarea id="about" name="about" rows="4" cols="30"></textarea>
+            <br><br>
+
+            <input type="checkbox" id="agree" name="agreement" value="Yes">
+            <label for="agree">I agree to the information provided.</label>
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="submit" formtarget="_blank">Submit in New Tab</button>
+
+    </form>
+
+</body>
+</html>

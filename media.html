@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Graphics and Media</title>
+</head>
+<body>
+    <nav>
+    <a href="index.html">Home</a> |
+    <a href="tables.html">Timetable</a> |
+    <a href="register.html">Register</a> |
+    <a href="media.html">Media</a>
+</nav>
+<hr>
+
+    <h1>My Graphics and Media Page</h1>
+
+    <!-- Canvas Drawing -->
+    <h2>House using Canvas</h2>
+
+    <canvas id="myCanvas" width="300" height="200"
+            style="border:1px solid black;">
+    </canvas>
+
+    <script>
+        let c = document.getElementById("myCanvas");
+        let ctx = c.getContext("2d");
+
+        // House body
+        ctx.fillStyle = "lightblue";
+        ctx.fillRect(80, 90, 120, 90);
+
+        // Roof
+        ctx.beginPath();
+        ctx.moveTo(70, 90);
+        ctx.lineTo(140, 30);
+        ctx.lineTo(210, 90);
+        ctx.stroke();
+
+        // Sun
+        ctx.beginPath();
+        ctx.arc(250, 40, 20, 0, 2 * Math.PI);
+        ctx.stroke();
+
+        // Text
+        ctx.fillStyle = "black";
+        ctx.fillText("My House", 110, 195);
+    </script>
+
+    <!-- SVG Drawing -->
+    <h2>House using SVG</h2>
+
+    <svg width="300" height="200">
+
+        <rect x="80" y="90" width="120" height="90"
+              fill="lightblue" stroke="black"/>
+
+        <polygon points="70,90 140,30 210,90"
+                 fill="brown" stroke="black"/>
+
+        <circle cx="250" cy="40" r="20" fill="yellow"/>
+
+        <rect x="125" y="125" width="30" height="55"
+              fill="brown" stroke="black"/>
+
+    </svg>
+
+    <!-- Video and Audio -->
+    <h2>My Video</h2>
+
+    <video width="300" controls poster="poster.jpg">
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+    <h2>My Audio</h2>
+
+    <audio controls>
+        <source src="audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Iframe -->
+    <h2>My Website Page</h2>
+
+    <iframe src="index.html" width="400" height="250">
+    </iframe>
+
+</body>
+</html>
